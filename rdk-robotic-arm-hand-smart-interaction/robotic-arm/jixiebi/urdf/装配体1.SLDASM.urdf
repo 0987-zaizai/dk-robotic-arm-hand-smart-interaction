@@ -1,0 +1,351 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.1-13-g25da24a  Build Version: 1.6.9683.40060
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="装配体1.SLDASM">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00713697175339903 -0.00475371332532633 0.039521790057498"
+        rpy="0 0 0" />
+      <mass
+        value="0.56889287063578" />
+      <inertia
+        ixx="0.00128037084702797"
+        ixy="-0.000169259381495632"
+        ixz="6.69025362177264E-05"
+        iyy="0.00146459612793825"
+        iyz="3.99209834506771E-05"
+        izz="0.00225397315455858" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.741176470588235 0.901960784313726 0.956862745098039 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Link1">
+    <inertial>
+      <origin
+        xyz="0.000934586978242252 0.000661895548023411 0.0284191680136563"
+        rpy="0 0 0" />
+      <mass
+        value="0.372905753666911" />
+      <inertia
+        ixx="0.000673298073473484"
+        ixy="-2.08848739049723E-05"
+        ixz="-2.30652135084673E-05"
+        iyy="0.000687678806035921"
+        iyz="-1.6344020127063E-05"
+        izz="0.00130119987895798" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.741176470588235 0.901960784313726 0.956862745098039 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j1"
+    type="revolute">
+    <origin
+      xyz="-0.014339 -0.0089804 0.0625"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-5"
+      upper="5"
+      effort="10"
+      velocity="1.5708" />
+    <dynamics
+      damping="0.02"
+      friction="0.12" />
+    <safety_controller
+      soft_upper_limit="10"
+      soft_lower_limit="-10"
+      k_position="80"
+      k_velocity="50" />
+  </joint>
+  <link
+    name="Link2">
+    <inertial>
+      <origin
+        xyz="0.0218339376518202 -0.0799495814359823 0.00969960291297542"
+        rpy="0 0 0" />
+      <mass
+        value="0.44413936980868" />
+      <inertia
+        ixx="0.000790391897662531"
+        ixy="0.000320038299566515"
+        ixz="-2.25096542040139E-05"
+        iyy="0.000573839705178815"
+        iyz="3.21133028538673E-05"
+        izz="0.00108785394786788" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.741176470588235 0.901960784313726 0.956862745098039 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j2"
+    type="revolute">
+    <origin
+      xyz="-0.00203743682505284 -0.00144874124119472 0.0800000000000001"
+      rpy="0 0 0" />
+    <parent
+      link="Link1" />
+    <child
+      link="Link2" />
+    <axis
+      xyz="0.814974730021347 0.579496496474855 0" />
+    <limit
+      lower="-3.1416"
+      upper="0"
+      effort="60"
+      velocity="1" />
+  </joint>
+  <link
+    name="Link3">
+    <inertial>
+      <origin
+        xyz="0.020569 0.026667 0.0022506"
+        rpy="0 0 0" />
+      <mass
+        value="0.10967" />
+      <inertia
+        ixx="7.9782E-05"
+        ixy="-1.7983E-05"
+        ixz="-4.7068E-06"
+        iyy="9.0206E-05"
+        iyz="5.7374E-06"
+        izz="7.6982E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.74118 0.90196 0.95686 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j3"
+    type="revolute">
+    <origin
+      xyz="0.131297917196365 -0.109758186643792 0.0212877289664713"
+      rpy="0 0 0" />
+    <parent
+      link="Link2" />
+    <child
+      link="Link3" />
+    <axis
+      xyz="0.814974730021349 0.579496496474853 0" />
+    <limit
+      lower="0"
+      upper="6.0214"
+      effort="50"
+      velocity="1" />
+  </joint>
+  <link
+    name="Link4">
+    <inertial>
+      <origin
+        xyz="-0.058112 0.081331 0.025091"
+        rpy="0 0 0" />
+      <mass
+        value="0.3506" />
+      <inertia
+        ixx="0.00038184"
+        ixy="7.5383E-05"
+        ixz="2.6618E-05"
+        iyy="0.00033982"
+        iyz="-2.9286E-05"
+        izz="0.00043855" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j4"
+    type="revolute">
+    <origin
+      xyz="0.015642 0.028045 0.0033804"
+      rpy="0 0 0" />
+    <parent
+      link="Link3" />
+    <child
+      link="Link4" />
+    <axis
+      xyz="0.56284 -0.79155 -0.23805" />
+    <limit
+      lower="0"
+      upper="3.14"
+      effort="6.7"
+      velocity="0.61" />
+    <dynamics
+      damping="0.01"
+      friction="0.05" />
+  </joint>
+  <link
+    name="Link5">
+    <inertial>
+      <origin
+        xyz="0.0030452 0.016894 -0.00011259"
+        rpy="0 0 0" />
+      <mass
+        value="0.10965" />
+      <inertia
+        ixx="3.9031E-05"
+        ixy="5.4109E-06"
+        ixz="-3.7553E-07"
+        iyy="3.5981E-05"
+        iyz="-1.1896E-06"
+        izz="3.6589E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.75294 0.75294 0.75294 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://装配体1.SLDASM/meshes/Link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j5"
+    type="revolute">
+    <origin
+      xyz="-0.105394597597128 0.126969066341983 0.0423357017973493"
+      rpy="0 0 0" />
+    <parent
+      link="Link4" />
+    <child
+      link="Link5" />
+    <axis
+      xyz="0.783453599217161 0.602675893718318 -0.151598895129557" />
+    <limit
+      lower="-0.5236"
+      upper="0.5236"
+      effort="6.7"
+      velocity="0.203" />
+    <dynamics
+      damping="0.015"
+      friction="0.08" />
+  </joint>
+</robot>

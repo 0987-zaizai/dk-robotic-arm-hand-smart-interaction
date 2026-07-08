@@ -1,0 +1,67 @@
+[0.012s] Invoking command in '/home/yahboom/Desktop/jixiebi/build/jixiebi': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/yahboom/Desktop/jixiebi -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yahboom/Desktop/jixiebi/install/jixiebi
+[0.173s] -- The C compiler identification is GNU 9.4.0
+[0.303s] -- The CXX compiler identification is GNU 9.4.0
+[0.307s] -- Check for working C compiler: /usr/bin/cc
+[0.387s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.388s] -- Detecting C compiler ABI info
+[0.448s] -- Detecting C compiler ABI info - done
+[0.454s] -- Detecting C compile features
+[0.455s] -- Detecting C compile features - done
+[0.457s] -- Check for working CXX compiler: /usr/bin/c++
+[0.521s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.521s] -- Detecting CXX compiler ABI info
+[0.588s] -- Detecting CXX compiler ABI info - done
+[0.594s] -- Detecting CXX compile features
+[0.594s] -- Detecting CXX compile features - done
+[0.603s] -- Found ament_cmake: 0.9.11 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.621s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.621s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.742s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.804s] -- Configuring done
+[0.806s] -- Generating done
+[0.807s] -- Build files have been written to: /home/yahboom/Desktop/jixiebi/build/jixiebi
+[0.811s] Invoked command in '/home/yahboom/Desktop/jixiebi/build/jixiebi' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake /home/yahboom/Desktop/jixiebi -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/yahboom/Desktop/jixiebi/install/jixiebi
+[0.812s] Invoking command in '/home/yahboom/Desktop/jixiebi/build/jixiebi': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/yahboom/Desktop/jixiebi/build/jixiebi -- -j4 -l4
+[0.841s] Invoked command in '/home/yahboom/Desktop/jixiebi/build/jixiebi' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --build /home/yahboom/Desktop/jixiebi/build/jixiebi -- -j4 -l4
+[0.870s] Invoking command in '/home/yahboom/Desktop/jixiebi/build/jixiebi': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/yahboom/Desktop/jixiebi/build/jixiebi
+[0.876s] -- Install configuration: ""
+[0.876s] -- Execute custom install script
+[0.876s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/sw_state_publisher.py
+[0.883s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/arm_sim_remote.py
+[0.889s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/joint_states_idle.py
+[0.896s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/joint_states_mux.py
+[0.902s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/action_group.py
+[0.909s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/scripts/arm_remote_gui.py
+[0.916s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/ament_index/resource_index/package_run_dependencies/jixiebi
+[0.923s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/ament_index/resource_index/parent_prefix_path/jixiebi
+[0.929s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/environment/ament_prefix_path.sh
+[0.935s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/environment/ament_prefix_path.dsv
+[0.943s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/environment/path.sh
+[0.952s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/environment/path.dsv
+[0.958s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/local_setup.bash
+[0.965s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/local_setup.sh
+[0.972s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/local_setup.zsh
+[0.980s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/local_setup.dsv
+[0.987s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/package.dsv
+[0.993s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/ament_index/resource_index/packages/jixiebi
+[1.000s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/cmake/jixiebiConfig.cmake
+[1.011s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/cmake/jixiebiConfig-version.cmake
+[1.015s] -- Symlinking: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/package.xml
+[1.023s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes
+[1.023s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/Link2.STL
+[1.025s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/Link5.STL
+[1.025s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/Link3.STL
+[1.027s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/Link4.STL
+[1.031s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/Link1.STL
+[1.034s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/meshes/base_link.STL
+[1.035s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/urdf
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/urdf/装配体1.SLDASM.urdf
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch/__pycache__
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch/__pycache__/display_with_hw_remote.launch.cpython-38.pyc
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch/__pycache__/display.launch.cpython-38.pyc
+[1.036s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch/display.launch.py
+[1.037s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/launch/display_with_hw_remote.launch.py
+[1.037s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/rviz
+[1.037s] -- Installing: /home/yahboom/Desktop/jixiebi/install/jixiebi/share/jixiebi/rviz/assembly1.rviz
+[1.038s] Invoked command in '/home/yahboom/Desktop/jixiebi/build/jixiebi' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/yahboom/orbbec_ws/install/yahboomcar_visual:/home/yahboom/orbbec_ws/install/yahboomcar_mediapipe:/home/yahboom/orbbec_ws/install/yahboomcar_astra:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_topic:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_tf:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_service:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_param:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_action:/home/yahboom/yahboomcar_ros2_ws/yahboomcar_ws/install/pkg_helloworld_py:/opt/ros/foxy /usr/bin/cmake --install /home/yahboom/Desktop/jixiebi/build/jixiebi
